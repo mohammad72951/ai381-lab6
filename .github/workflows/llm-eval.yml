@@ -39,6 +39,4 @@ jobs:
       - name: Evaluate on the golden set
         env:
           MIN_QUALITY: "0.5"
-        env:
-
         run: python -m llm.eval.run_eval --types rag,refusal --threshold "$MIN_QUALITY"
