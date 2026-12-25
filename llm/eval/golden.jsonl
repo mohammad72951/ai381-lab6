@@ -1,4 +1,4 @@
-﻿{"id":"q01","lang":"en","type":"rag","question":"How much does the Fiber 100 plan cost per month?","expected":["25"]}
+{"id":"q01","lang":"en","type":"rag","question":"How much does the Fiber 100 plan cost per month?","expected":["25"]}
 {"id":"q02","lang":"en","type":"rag","question":"What is the monthly price of the basic internet plan?","expected":["plan"]}
 {"id":"q03","lang":"en","type":"rag","question":"Does the Fiber plan require a long-term contract?","expected":["month"]}
 {"id":"q04","lang":"en","type":"rag","question":"What support hours are available?","expected":["support"]}
