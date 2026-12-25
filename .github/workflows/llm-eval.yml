@@ -38,7 +38,7 @@ jobs:
         run: curl -fsS --retry 40 --retry-delay 15 --retry-all-errors "$LLM_BASE_URL/models"
       - name: Evaluate on the golden set
         env:
-          MIN_QUALITY: "0.5"
+          MIN_QUALITY: "0.99"
         env:
 
         run: python -m llm.eval.run_eval --types rag,refusal --threshold "$MIN_QUALITY"
